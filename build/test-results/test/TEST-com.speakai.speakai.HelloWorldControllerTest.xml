@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.speakai.speakai.HelloWorldControllerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-06T11:46:59.817Z" hostname="rob-OMEN-Laptop-15-en1xxx" time="0.48">
+  <properties/>
+  <testcase name="testHelloEndpoint()" classname="com.speakai.speakai.HelloWorldControllerTest" time="0.48"/>
+  <system-out><![CDATA[13:46:58.622 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.speakai.speakai.HelloWorldControllerTest]: HelloWorldControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:46:58.709 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.speakai.speakai.SpeakaiApplication for test class com.speakai.speakai.HelloWorldControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2025-10-06T13:46:58.986+02:00  INFO 60118 --- [speakai] [    Test worker] c.s.speakai.HelloWorldControllerTest     : Starting HelloWorldControllerTest using Java 21.0.8 with PID 60118 (started by rob in /home/rob/Documents/development/speakerai)
+2025-10-06T13:46:58.987+02:00  INFO 60118 --- [speakai] [    Test worker] c.s.speakai.HelloWorldControllerTest     : No active profile set, falling back to 1 default profile: "default"
+2025-10-06T13:46:59.773+02:00  INFO 60118 --- [speakai] [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2025-10-06T13:46:59.774+02:00  INFO 60118 --- [speakai] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2025-10-06T13:46:59.776+02:00  INFO 60118 --- [speakai] [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2025-10-06T13:46:59.802+02:00  INFO 60118 --- [speakai] [    Test worker] c.s.speakai.HelloWorldControllerTest     : Started HelloWorldControllerTest in 0.997 seconds (process running for 1.748)
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (/home/rob/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.17.7/fbf3d6d649ed37fc9e9c59480a05be0a26e3c2da/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
